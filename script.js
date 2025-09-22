@@ -53,7 +53,7 @@ function startquiz(){
 
 function showQuestion(){
     answersDisabled = false;
-    sectionquestions.innerHTML = " ";
+    sectionquestions.innerHTML = "";
     const myquestion = questions[questionIndex]
     currentquestion.textContent = myquestion.question;
     currentquestionindex.textContent = questionIndex+1;
